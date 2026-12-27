@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T12:12:03Z",
+  "updated": "2026-12-27T12:25:57Z",
   "count": 75,
   "stocks": [
     {
@@ -2532,7 +2532,7 @@
     {
       "symbol": "IRDM",
       "name": "Iridium Communications Inc",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "price": null,
       "change": null,
       "change_pct": null,
